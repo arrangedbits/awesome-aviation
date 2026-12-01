@@ -178,6 +178,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 * [CFI (Certified Flight Instructor)](https://www.faa.gov/pilots/become/flight_instructor) - The most common stepping stone to a professional flying career.
 * [Regional Airline Association](https://www.raa.org/) - Information on regional airline careers and the pilot pipeline.
 * [NBAA - Corporate Aviation Careers](https://www.nbaa.org/professional-development/careers/) - Business and corporate aviation career resources.
+* [Aviation Prep](https://aviation-prep.byte47.com/) - Free practice for IATA travel, GDS (Amadeus, Sabre, Travelport), cabin crew and airport careers exams. No sign-up.
 
 # Mobile Apps
 * [CloudAhoy](https://www.cloudahoy.com/) - Flight debrief and analysis app. Replay your flights in 3D.
