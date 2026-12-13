@@ -202,6 +202,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 
 ## Websites
 * [Pilotweb](https://www.pilotweb.aero/home)
+* [Schoolifly](https://schoolifly.com) - Operations system for flight schools: flight log, student balances, aircraft schedules and RAV reports.
 
 ## Print Magazines
 * [Plane and Pilot](https://www.planeandpilotmag.com/)
