@@ -171,6 +171,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 * [FAA Part 107](https://www.faa.gov/uas/commercial_operators) - Commercial drone pilot certification and rules.
 * [FAA Recreational Flyers](https://www.faa.gov/uas/recreational_flyers) - Rules and guidelines for flying drones recreationally.
 * [B4UFLY App](https://www.faa.gov/uas/getting_started/b4ufly) - FAA's app to check airspace restrictions before flying a drone.
+* [AloftWatch](https://aloftwatch.com/) - Free UAS preflight weather briefing with 100-400ft AGL wind shear, live METAR, solar Kp index, and civil twilight.
 * [AUVSI](https://www.auvsi.org/) - Association for Uncrewed Vehicle Systems International.
 
 # Career Paths
