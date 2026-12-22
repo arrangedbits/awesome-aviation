@@ -132,6 +132,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 * [What’s the difference between 1090 and 978? - Cincinnati Avionics](https://cincinnatiavionics.com/ads-b-out-difference-1090-978/)
 * [ADSBexchange.com](https://www.adsbexchange.com/) - Unfiltered ADS-B data aggregator.
 * [SkyLink API](https://skylinkapi.com/) - All-in-one aviation REST API with live ADS-B traffic, aerodrome charts for 90+ countries, NOTAMs, carbon estimates, and flight-time prediction.
+* [FlightByte](https://flightbyte.dev/) - Flight status REST API for commercial flights, with signed webhooks for delays, gate changes, departures and arrivals. Has a free plan.
 * [dump1090](https://github.com/antirez/dump1090) - Open-source ADS-B decoder.
 
 # Simulation
