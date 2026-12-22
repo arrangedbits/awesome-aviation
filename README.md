@@ -142,6 +142,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 
 ## Online ATC Networks
 * [VATSIM](https://www.vatsim.net/) - Online ATC network for flight sims with live human controllers worldwide.
+* [Awesome Air Traffic Control](https://github.com/arquicanedo/awesome-air-traffic-control) - Air traffic control simulators, radar clients, research platforms, data tools, and training material.
 
 ## Radio Simulation
 * [Pilot edge](https://www.pilotedge.net/pages/cat-ratings) - Radio simulation to complement flight simulation.
