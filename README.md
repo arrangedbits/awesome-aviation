@@ -133,6 +133,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 * [ADSBexchange.com](https://www.adsbexchange.com/) - Unfiltered ADS-B data aggregator.
 * [SkyLink API](https://skylinkapi.com/) - All-in-one aviation REST API with live ADS-B traffic, aerodrome charts for 90+ countries, NOTAMs, carbon estimates, and flight-time prediction.
 * [dump1090](https://github.com/antirez/dump1090) - Open-source ADS-B decoder.
+* [OPDI - Open Performance Data Initiative](https://www.opdi.aero/) - Open flight data derived from OpenSky Network ADS-B: daily flight lists and, for every flight, its events from off-block to in-block, including taxiing, runway use, top of climb and descent, level-offs, holdings, point merge and go-arounds. Free for non-profit research and education.
 
 # Simulation
 
