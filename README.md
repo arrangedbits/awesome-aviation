@@ -148,6 +148,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 
 # Psychology of flying
 * ⭐[The overview effect](https://www.nasa.gov/johnson/HWHAP/the-overview-effect) - "The impact of looking down at the Earth from above, and how it can create a shift in the way astronauts view and think about our planet and life itself". IMHO the same applies to pilots a few thousand feet AGL.
+* [Smooth Air](https://smoothair.app/en/) - Free self-help app for fear of flying: Airbus A320 and Boeing 737 cabin sounds explained by flight phase, breathing exercises and [sourced guides](https://smoothair.app/en/guides/). Not therapy.
 
 # Safety & Accident Investigation
 * [NTSB Aviation Accident Database](https://www.ntsb.gov/Pages/AviationQuery.aspx) - Searchable database of aviation accident reports and investigations.
