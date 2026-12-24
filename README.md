@@ -139,6 +139,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 ## Personal Flight Simulators
 * [X-Plane](https://www.x-plane.com) - A good option for getting started.
 * [Microsoft Flight Simulator 2024](https://www.flightsimulator.com/) - Stunning scenery, real-world weather, and career modes. The gold standard for consumer flight simulation.
+* [Ikar](https://ikar.xtrslab.com/) - Free flight simulator in the browser with live weather and live air traffic. No install or account.
 
 ## Online ATC Networks
 * [VATSIM](https://www.vatsim.net/) - Online ATC network for flight sims with live human controllers worldwide.
