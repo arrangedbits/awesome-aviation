@@ -178,6 +178,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 * [CFI (Certified Flight Instructor)](https://www.faa.gov/pilots/become/flight_instructor) - The most common stepping stone to a professional flying career.
 * [Regional Airline Association](https://www.raa.org/) - Information on regional airline careers and the pilot pipeline.
 * [NBAA - Corporate Aviation Careers](https://www.nbaa.org/professional-development/careers/) - Business and corporate aviation career resources.
+* [AFOQT Tests (Form T Score Calculator & Drills)](https://afoqttests.com/afoqt-score-calculator/) - Free browser-based USAF Air Force Officer Qualifying Test composite score estimator and timed Form T drills (Table Reading, Instrument Comprehension, Aviation Info) for aspiring military pilots.
 
 # Mobile Apps
 * [CloudAhoy](https://www.cloudahoy.com/) - Flight debrief and analysis app. Replay your flights in 3D.
