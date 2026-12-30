@@ -202,6 +202,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 
 ## Websites
 * [Pilotweb](https://www.pilotweb.aero/home)
+* [AirportPocket](https://airportpocket.com/) - Live flights on illustrated miniature maps of 24 airports, with runways, gates and airline liveries.
 
 ## Print Magazines
 * [Plane and Pilot](https://www.planeandpilotmag.com/)
