@@ -172,6 +172,7 @@ An interesting intersection of aviation and technology for someone who likes to 
 * [FAA Recreational Flyers](https://www.faa.gov/uas/recreational_flyers) - Rules and guidelines for flying drones recreationally.
 * [B4UFLY App](https://www.faa.gov/uas/getting_started/b4ufly) - FAA's app to check airspace restrictions before flying a drone.
 * [AUVSI](https://www.auvsi.org/) - Association for Uncrewed Vehicle Systems International.
+* [NomyParts](https://www.nomyparts.com/) - Directory of components for professional drones and eVTOL aircraft, with sourced specs and comparisons.
 
 # Career Paths
 * [AOPA - Flight Training](https://www.aopa.org/training-and-safety) - Resources for every stage of pilot training.
